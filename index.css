@@ -1,0 +1,172 @@
+/* Navbar */
+.navbar 
+{
+    background-color: #be97ff;
+}
+
+#navbarNav .nav-link 
+{
+    color: black;
+    font-family: 'Source Serif 4', serif;
+    font-weight: bold;
+    padding: 0 30px;
+    text-align: center;  
+}
+
+/* Landing Section */
+#landing 
+{
+    background-color: #fdf7ff;
+    min-height: 100vh;  
+    max-width: 100%;        
+    padding: 0; 
+}
+
+#landing .container,
+#landing .row 
+{
+  margin: 0;
+  padding: 0;
+}
+
+#landing img.profile-img 
+{
+    max-width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+
+#landing h1, #landing h2 
+{
+    font-family: 'DM Serif Text', serif;
+}
+
+#landing p 
+{
+    font-family: 'Source Serif 4', serif;
+}
+
+
+#landing .row 
+{
+    flex-direction: column; 
+}
+
+@media (min-width: 768px) 
+{
+    #landing .row 
+    {
+        flex-direction: row; 
+    }
+    #landing .col-md-4 
+    {
+        order: 1; /
+    }
+    #landing .col-md-6 
+    {
+        order: 2; 
+    }
+}
+
+/* My Projects */
+#projects h1 
+{
+    font-family: 'DM Serif Text', serif;
+    text-align: center;
+    padding-top: 3rem;
+    margin: 0;
+}
+
+#projects .card-body 
+{
+    font-family: 'Source Serif 4', serif;
+    text-align: center;
+}
+
+#projects .card-img-top 
+{
+    object-fit: contain;
+    padding: 10px;
+}
+
+
+/* Tools */
+#tools 
+{
+    font-family: 'DM Serif Text', serif;
+    text-align: center;
+    padding-top: 3rem;
+    min-height: 100vh;
+}
+
+#tools img 
+{
+    object-fit: contain;
+    max-height: 100px;  
+    max-width: 100px;   
+    margin-bottom: 20px; 
+}
+
+
+/* Contact */
+#contact 
+{
+    font-family: 'DM Serif Text', serif;
+    text-align: center;
+    padding-top: 50px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-field 
+{
+    width: 40%; /
+    max-width: 600px; 
+}
+
+#contact .form-control 
+{
+    width: 100%;
+    padding: 12px;
+}
+
+#contact .custom-btn 
+{
+    background-color: #9b89b4;
+    color: #fdf7ff;
+    border: none;
+    padding: 10px 24px;
+    font-size: 18px;
+    border-radius: 50px;
+    width: 100%; 
+    max-width: 600px; 
+}
+
+#contact img 
+{
+    object-fit: contain;
+    max-height: 40px;
+    max-width: 40px;
+}
+
+/*Footer*/
+footer 
+{
+	background-color: #be97ff;
+	color: black;
+	font-family: 'Source Serif 4', serif;
+	text-align: center;
+	padding: 0;
+}
+
+footer p 
+{
+	margin: 0;
+	padding: 0;
+}
