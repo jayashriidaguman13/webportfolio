@@ -1,4 +1,8 @@
 /* Navbar */
+html {
+    scroll-behavior: smooth;
+}
+
 .navbar 
 {
     background-color: #be97ff;
